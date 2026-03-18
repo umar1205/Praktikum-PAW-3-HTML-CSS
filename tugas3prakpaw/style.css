@@ -1,0 +1,201 @@
+@font-face {
+    font-family: Lexend;
+    src :url("Lexend-VariableFont_wght.ttf");
+}
+
+.login{
+    display : flex;
+    margin : 0;
+}
+
+.login-left{
+    width : 65%;
+}
+
+.login-right{
+    width : 35%;
+}
+
+.tekslogin{
+    text-align: center;
+    font-family: Lexend;
+    color: #03045E;
+    font-size: 48px;
+    font-weight: bold;
+    margin-top : 30%;
+}
+
+.kotakemail {
+    display : flex;
+    align-items : center;
+    width : 350px;
+    height : 64px;
+    border: 2px solid rgba(0, 0, 0, 0.4);
+    border-radius: 25px;
+    margin : auto;
+}
+
+.login .kotakemail {
+    margin-top : 40%
+}
+
+.logo-email {
+    width : 32px;
+    height : 32px;
+    opacity : 0.4;
+    margin-right : 6px;
+    margin-left : 16px;
+}
+
+.teksemail {
+    font-family : Lexend;
+    color :rgba(0, 0, 0, 0.4);
+    font-size : 24px;
+    font-weight: 300;
+}
+
+.kotakpass {
+    display : flex;
+    align-items : center;
+    width : 350px;
+    height : 64px;
+    border: 2px solid rgba(0, 0, 0, 0.4);
+    border-radius: 25px;
+    margin : auto;
+    margin-top : 10%;
+}
+
+.logo-pass {
+    width : 32px;
+    height : 32px;
+    opacity : 0.4;
+    margin-right : 6px;
+    margin-left : 16px;
+}
+
+.tekspass {
+    font-family : Lexend;
+    color :rgba(0, 0, 0, 0.4);
+    font-size : 24px;
+    font-weight: 300;
+}
+
+.teksforgot {
+    font-family: Lexend;
+    color : #0077B6;
+    font-size: 16px;
+    font-weight: 300;
+    margin-left : 18%;
+}
+
+.teksforgot:hover {
+    text-decoration: underline;
+}
+
+.button-submit {
+    display : flex;
+    align-items : center;
+    justify-content: center;
+    width : 350px;
+    height : 64px;
+    background-color: #03045E;
+    border-radius: 25px;
+    margin : auto;
+}
+
+.login .button-submit {
+    margin-top : 10%;
+}
+
+.teks-button {
+    font-family: Lexend;
+    color : white;
+    font-size: 24px;
+}
+
+.info {
+    display : flex;
+    justify-content: space-between;
+}
+
+.teksacc {
+    font-family: Lexend;
+    color : #0077B6;
+    font-size: 16px;
+    font-weight: 300;
+    margin-left : 18%;
+}
+
+.tekspindah {
+    font-family: Lexend;
+    color : #0077B6;
+    font-size: 16px;
+    font-weight: 300;
+    margin-right : 18%;
+    white-space: nowrap;
+}
+
+.tekspindah:hover {
+    text-decoration: underline;
+}
+
+.pindahhalaman {
+    text-decoration: none;
+    margin-right : 18%;
+}
+
+.signup{
+    display : flex;
+    margin : 0;
+}
+
+.signup-left{
+    width : 65%;
+}
+
+.signup-right{
+    width : 35%;
+}
+
+.tekssignup{
+    text-align: center;
+    font-family: Lexend;
+    color: #03045E;
+    font-size: 48px;
+    font-weight: bold;
+    margin-top : 30%;
+}
+
+.kotakuser {
+    display : flex;
+    align-items : center;
+    width : 350px;
+    height : 64px;
+    border: 2px solid rgba(0, 0, 0, 0.4);
+    border-radius: 25px;
+    margin : auto;
+    margin-top : 20%;
+}
+
+.logo-user {
+    width : 32px;
+    height : 32px;
+    opacity : 0.4;
+    margin-right : 6px;
+    margin-left : 16px;
+}
+
+.teksuser {
+    font-family : Lexend;
+    color :rgba(0, 0, 0, 0.4);
+    font-size : 24px;
+    font-weight: 300;
+}
+
+.signup .kotakemail {
+    margin-top : 10%;
+}
+
+.signup .button-submit {
+    margin-top : 20%;
+}
